@@ -1,0 +1,73 @@
+{
+ "flows": [
+  {
+   "channel": "Meta",
+   "headline": "Every artist you love, in one place. Free.",
+   "paywall_opens_on": "their mix: Fadel Shaker and the two artists they pick",
+   "note": "the mix plays before any account"
+  },
+  {
+   "channel": "Meta",
+   "headline": "Your 3 free months are waiting.",
+   "paywall_opens_on": "3 months of Plus, free",
+   "note": "four songs downloaded before the offer starts"
+  },
+  {
+   "channel": "Google AdMob",
+   "headline": "Adam’s new songs are here.",
+   "paywall_opens_on": "All of Adam’s new songs, no ads, offline",
+   "note": "the song they pick plays at once, with Follow Adam"
+  }
+ ],
+ "prices": {
+  "monthly": "AED 22.99",
+  "family_monthly": "AED 34.49",
+  "trial": "none published; 3 months free is the year-end Meta ad's own offer",
+  "source": "UAE App Store in-app purchases; Meta ad of 15 December 2026"
+ },
+ "today": {
+  "text": "every install opens on “MILLIONS OF SONGS AND PODCASTS” with Sign in and Create account, then an emailed code and the artist picker, before a single song",
+  "source": "audit_frames"
+ },
+ "asks": [
+  "Pick your favorite artists & get personalized recommendations"
+ ],
+ "rebuild": "each ad opens its own first screen, and music plays before the account",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "Open on the ad’s promise",
+   "screen": "Arrive",
+   "outcome": "purchases +5–10%"
+  },
+  {
+   "n": 2,
+   "title": "One question the ad already half-answered",
+   "screen": "One question",
+   "outcome": "purchases +5–10%"
+  },
+  {
+   "n": 3,
+   "title": "Music before the account",
+   "screen": "First win",
+   "outcome": "purchases +10–20%"
+  },
+  {
+   "n": 4,
+   "title": "A Plus paywall that names what they just played",
+   "screen": "Paywall",
+   "outcome": "purchases +5–15%"
+  },
+  {
+   "n": 5,
+   "title": "Carry the ad’s offer onto the paywall",
+   "screen": "Paywall",
+   "outcome": "trial starts +10–20%"
+  }
+ ],
+ "languages": [
+  "en",
+  "ar",
+  "fr"
+ ]
+}
